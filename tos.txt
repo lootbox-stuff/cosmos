@@ -1,0 +1,24 @@
+   _____ ____   _____ __  __  ____   _____   _______ ______ _____  __  __  _____    ____  ______    _____ ______ _______      _______ _____ ______ 
+  / ____/ __ \ / ____|  \/  |/ __ \ / ____| |__   __|  ____|  __ \|  \/  |/ ____|  / __ \|  ____|  / ____|  ____|  __ \ \    / /_   _/ ____|  ____|
+ | |   | |  | | (___ | \  / | |  | | (___      | |  | |__  | |__) | \  / | (___   | |  | | |__    | (___ | |__  | |__) \ \  / /  | || |    | |__   
+ | |   | |  | |\___ \| |\/| | |  | |\___ \     | |  |  __| |  _  /| |\/| |\___ \  | |  | |  __|    \___ \|  __| |  _  / \ \/ /   | || |    |  __|  
+ | |___| |__| |____) | |  | | |__| |____) |    | |  | |____| | \ \| |  | |____) | | |__| | |       ____) | |____| | \ \  \  /   _| || |____| |____ 
+  \_____\____/|_____/|_|  |_|\____/|_____/     |_|  |______|_|  \_\_|  |_|_____/   \____/|_|      |_____/|______|_|  \_\  \/   |_____\_____|______|
+                                                                                                                                                   
+                                                                                                                                                   
+Cosmos is a Front-end emulator. This means that we store your emulated games in a neat array of rounded squares and overused tweening.
+As a user of Cosmos (and the emulated games your storing on Cosmos), you consent and agree to the following terms and rules:
+
+USER RESPONSIBILITES:
+- You are solely responsible for the files you upload to Cosmos
+  - Cosmos does not take responsibilty for any illegal or offensive media that you upload or store on your device(s)
+- You are to only use Cosmos to upload, store and play emulated video games that you legally own and have paid for/downloaded from the original vendor or manufacturer of said video game
+- You are resposible for any charges pressed against you for owning illegal internet/digital media or content. Cosmos does not have any affiliation with what you own or where you got it from
+Cosmos does not condone, support, or facilitate internet piracy or the illegal downloading of copyrighted games.
+
+LIMITATION OF LIABILITY AND DISCLAIMER:
+- Cosmos is provided "as is" without warranty of any kind. The developers of Cosmos are not affiliated with, authorized, or endorsed by any video game hardware manufacturers, publishers, oonsole creators. The developers are not liable for any legal actions, datr ca loss, or system damage resulting from your use of this tool.
+
+OTHER NOTES:
+- If you are provided with a fake copy/version of Cosmos that is responsible with damage/destruction to you or your devices/files/info, whether it be physical or digital, Cosmos is not resposible for said damages.
+- Cosmos and its developers are not responsible if any info that the user has stored on their device or provided to Cosmos itself is leaked, deleted, or given to/accessed by unauthorized individuals.
